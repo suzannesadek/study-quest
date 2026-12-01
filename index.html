@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Study Quest 🦷</title>
+<meta name="theme-color" content="#5b4bff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a href="#home" class="brand">🦷 Study Quest</a>
+  <div class="stats">
+    <span class="pill" id="streakPill" title="Day streak">🔥 0</span>
+    <span class="pill" id="xpPill" title="XP">⭐ 0</span>
+  </div>
+</header>
+<main id="app"></main>
+<nav class="tabs">
+  <a href="#home" data-tab="home">🏠<span>Plan</span></a>
+  <a href="#cards" data-tab="cards">🃏<span>Cards</span></a>
+  <a href="#games" data-tab="games">🎮<span>Games</span></a>
+  <a href="#songs" data-tab="songs">🎤<span>Songs</span></a>
+  <a href="#tricks" data-tab="tricks">🧠<span>Tricks</span></a>
+</nav>
+<canvas id="confetti"></canvas>
+<script src="weeks.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
